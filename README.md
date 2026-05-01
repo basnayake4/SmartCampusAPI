@@ -151,7 +151,7 @@ curl -X POST http://localhost:8080/SmartCampusAPI/api/v1/sensors \
 
 ---
 
-## Conceptual Report — Question Answers
+##  Report — Question Answers
 
 ---
 
